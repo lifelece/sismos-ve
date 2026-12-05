@@ -1,10 +1,10 @@
 {
   "metadata": {
     "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
-    "ultima_verificacion": "2026-11-29",
+    "ultima_verificacion": "2026-12-05",
     "atribucion": "Datos: U.S. Geological Survey (USGS), dominio publico",
     "catalogo_n": 4362,
-    "catalogo_sha256": "3974b8c2a1c326f899345b2cff0ef403134cacdb3e6ad253bf08682d14cd0a5b",
+    "catalogo_sha256": "26b341b64c3df3c682d34fa0bd38231874eaddd699b335a4ab7dceffe3f5ed27",
     "metodo": {
       "version": "1",
       "declustering": "gardner-knopoff-1974",
@@ -120,7 +120,7 @@
       },
       "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
       "confianza": "media",
-      "ultima_verificacion": "2026-11-29"
+      "ultima_verificacion": "2026-12-05"
     },
     {
       "id": "S01",
@@ -168,7 +168,7 @@
       },
       "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
       "confianza": "media",
-      "ultima_verificacion": "2026-11-29"
+      "ultima_verificacion": "2026-12-05"
     },
     {
       "id": "S02",
@@ -179,8 +179,8 @@
       "n_no_aplica": 0,
       "n_en_vista_venezuela": 366,
       "centro": {
-        "lat": 8.56,
-        "lon": -71.0031
+        "lat": 8.5599,
+        "lon": -71.003
       },
       "caja": [
         -73.49,
@@ -222,7 +222,7 @@
       },
       "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
       "confianza": "media",
-      "ultima_verificacion": "2026-11-29"
+      "ultima_verificacion": "2026-12-05"
     },
     {
       "id": "I02",
@@ -276,7 +276,7 @@
       },
       "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
       "confianza": "media",
-      "ultima_verificacion": "2026-11-29"
+      "ultima_verificacion": "2026-12-05"
     },
     {
       "id": "S03",
@@ -330,7 +330,7 @@
       },
       "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
       "confianza": "media",
-      "ultima_verificacion": "2026-11-29"
+      "ultima_verificacion": "2026-12-05"
     }
   ]
 }
