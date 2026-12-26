@@ -1,10 +1,10 @@
 {
   "metadata": {
     "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
-    "ultima_verificacion": "2026-12-15",
+    "ultima_verificacion": "2026-12-26",
     "atribucion": "Datos: U.S. Geological Survey (USGS), dominio publico",
-    "catalogo_n": 4365,
-    "catalogo_sha256": "934700314c1a3edf8660924e16829e1845813c361fcd09bdc8801d42ce0a4465",
+    "catalogo_n": 4366,
+    "catalogo_sha256": "7c25aaa44ed370219f7d498083824d8030d9d6db1b37887f71aac7eb6c872a4f",
     "metodo": {
       "version": "1",
       "declustering": "gardner-knopoff-1974",
@@ -61,7 +61,7 @@
       "grupos_max": 0
     },
     "resumen": {
-      "fondo": 1427,
+      "fondo": 1428,
       "secuencia": 663,
       "no_aplica": 2275,
       "sin_zona": 471
@@ -120,7 +120,7 @@
       },
       "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
       "confianza": "media",
-      "ultima_verificacion": "2026-12-15"
+      "ultima_verificacion": "2026-12-26"
     },
     {
       "id": "S01",
@@ -168,7 +168,7 @@
       },
       "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
       "confianza": "media",
-      "ultima_verificacion": "2026-12-15"
+      "ultima_verificacion": "2026-12-26"
     },
     {
       "id": "S02",
@@ -179,13 +179,13 @@
       "n_no_aplica": 0,
       "n_en_vista_venezuela": 367,
       "centro": {
-        "lat": 8.5639,
+        "lat": 8.5638,
         "lon": -70.9951
       },
       "caja": [
         -73.49,
         4.109,
-        -66.6947,
+        -66.7167,
         12.998
       ],
       "en_borde": true,
@@ -222,7 +222,7 @@
       },
       "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
       "confianza": "media",
-      "ultima_verificacion": "2026-12-15"
+      "ultima_verificacion": "2026-12-26"
     },
     {
       "id": "I02",
@@ -276,19 +276,19 @@
       },
       "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
       "confianza": "media",
-      "ultima_verificacion": "2026-12-15"
+      "ultima_verificacion": "2026-12-26"
     },
     {
       "id": "S03",
       "clase_profundidad": "superficial",
-      "n_eventos": 1419,
-      "n_fondo": 941,
+      "n_eventos": 1420,
+      "n_fondo": 942,
       "n_secuencia": 478,
       "n_no_aplica": 0,
       "n_en_vista_venezuela": 801,
       "centro": {
-        "lat": 10.8539,
-        "lon": -61.7608
+        "lat": 10.8552,
+        "lon": -61.7596
       },
       "caja": [
         -65.808,
@@ -300,16 +300,16 @@
       "lugar_usgs_frecuente": "Güiria, Venezuela",
       "periodo": {
         "desde": "1990-02-03",
-        "hasta": "2026-10-02"
+        "hasta": "2026-11-23"
       },
       "territorio": {
         "venezuela": 150,
         "costa": 651,
         "disputa": 0,
-        "fuera": 618
+        "fuera": 619
       },
       "sensibilidad": {
-        "jaccard_min": 0.991
+        "jaccard_min": 0.992
       },
       "gutenberg_richter": {
         "publicado": true,
@@ -330,7 +330,7 @@
       },
       "fuente": "Cálculo de sismos-ve sobre USGS FDSN Event Web Service",
       "confianza": "media",
-      "ultima_verificacion": "2026-12-15"
+      "ultima_verificacion": "2026-12-26"
     }
   ]
 }
